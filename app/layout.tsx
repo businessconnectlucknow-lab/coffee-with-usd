@@ -1,4 +1,6 @@
 ﻿import type { Metadata } from 'next';
 import './globals.css';
 export const metadata: Metadata = { title: 'Coffee With USD | Good Talk. Real Impact.', description: 'A Lucknow podcast exploring society, politics, health, business and the people shaping tomorrow.' };
-export default function RootLayout({ children }: Readonly<{children: React.ReactNode}>) { return <html lang="en"><body>{children}</body></html>; }
+export default function RootLayout({ children }: Readonly<{children: React.ReactNode}>) {
+  return <html lang="en"><body>{children}<a className="whatsapp-float" href="https://wa.me/919793666661?text=Hello%20Coffee%20With%20USD%2C%20I%27d%20like%20to%20connect." target="_blank" rel="noopener noreferrer" aria-label="Chat with Coffee With USD on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.38L3.4 28.6l6.37-1.67A12.72 12.72 0 1 0 16.02 3.2Zm0 23.1c-1.9 0-3.78-.5-5.4-1.48l-.39-.23-3.78.99 1.01-3.68-.25-.4a10.36 10.36 0 1 1 8.81 4.8Zm5.69-7.76c-.31-.16-1.84-.91-2.12-1.02-.28-.1-.49-.16-.7.16-.2.31-.8 1.01-.98 1.22-.18.2-.36.23-.67.08-.31-.16-1.31-.49-2.49-1.55-.92-.82-1.55-1.84-1.73-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.36.47-.54.15-.18.2-.31.31-.52.1-.2.05-.38-.03-.54-.08-.15-.7-1.69-.96-2.31-.25-.6-.51-.52-.7-.53h-.6c-.2 0-.54.08-.82.39-.28.3-1.07 1.04-1.07 2.54s1.1 2.95 1.25 3.15c.15.21 2.16 3.3 5.24 4.63.73.31 1.3.5 1.75.64.74.23 1.41.2 1.95.12.6-.09 1.84-.75 2.1-1.48.26-.72.26-1.35.18-1.48-.08-.13-.28-.2-.59-.36Z"/></svg></a></body></html>;
+}
